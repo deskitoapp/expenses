@@ -21,7 +21,7 @@
 <a href="https://www.deskito.app/en/expenses">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Expenses running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="420" alt="Deskito Expenses running on Windows"></p>
 
 Deskito Expenses collects receipts, mileage and trips while you work and, at month-end, produces a delivery PDF with every receipt plus an XLSX workbook with the totals already calculated. Records are kept in an encrypted database on your device. No account, no cloud, no subscription and no network permission.
 
