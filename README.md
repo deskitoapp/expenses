@@ -1,97 +1,182 @@
-<p align="center"><img src="assets/icon.png" width="96" alt="Deskito Expenses icon"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Deskito Expenses icon"></p>
 
 <h1 align="center">Deskito Expenses</h1>
 
-<p align="center"><strong>Offline expense reports: receipts, mileage and trips ready in PDF and XLSX.</strong><br>
-Offline expense tracker: receipts, mileage log, trips, PDF & XLSX reports.<br>
+<p align="center"><strong>Expense reports that fill themselves in: receipts, mileage and trips, delivered as PDF and XLSX, offline.</strong><br>
 <em>Relax, we've got this.</em></p>
 
 <p align="center">
-<a href="#download">Download</a> ·
-<a href="#privacy">Privacy</a> ·
-<a href="https://www.deskito.app/en/expenses">Website</a> ·
-<a href="https://github.com/deskitoapp">More Deskito apps</a>
+<a href="https://github.com/deskitoapp/expenses/releases/latest"><img alt="Latest Windows release" src="https://img.shields.io/github/v/release/deskitoapp/expenses?label=windows&color=F26B3A"></a>
+<img alt="Android and Windows" src="https://img.shields.io/badge/platforms-Android%20%7C%20Windows-444">
+<img alt="Works offline" src="https://img.shields.io/badge/works-offline-2e7d32">
+<img alt="No account" src="https://img.shields.io/badge/account-not%20needed-2e7d32">
+<img alt="Free for personal use" src="https://img.shields.io/badge/personal%20use-free-1565c0">
 </p>
-
-<p align="center"><img src="assets/feature-graphic-1024x500.png" width="720" alt="Deskito Expenses"></p>
 
 <p align="center">
-<img src="assets/01-home.png" width="200" alt="Deskito Expenses screenshot">
-<img src="assets/02-expense.png" width="200" alt="Deskito Expenses screenshot">
-<img src="assets/03-deliver.png" width="200" alt="Deskito Expenses screenshot">
-<img src="assets/04-mileage.png" width="200" alt="Deskito Expenses screenshot">
+<a href="#download"><b>Download</b></a> ·
+<a href="#features">Features</a> ·
+<a href="docs/faq.md">FAQ</a> ·
+<a href="docs/privacy-and-permissions.md">Privacy</a> ·
+<a href="https://www.deskito.app/en/expenses">Website</a>
 </p>
+
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Expenses running on Windows 11"></p>
+
+Deskito Expenses collects receipts, mileage and trips while you work and, at month-end, produces a delivery PDF with every receipt plus an XLSX workbook with the totals already calculated. Records are kept in an encrypted database on your device. No account, no cloud, no subscription and no network permission.
+
+## At a glance
+
+| Topic | Details |
+| :--- | :--- |
+| **Platforms** | Android (Google Play) · Windows 10/11 x64 (installer or portable ZIP) |
+| **Account** | Not needed. No sign-up, no ads, no tracking, no analytics. |
+| **Network** | None. Network permissions are removed from the Android app, and the build fails if one is added. |
+| **Your data** | On the device, in an AES-256 encrypted database (SQLCipher) with encrypted attachments. |
+| **Languages** | English and Italian |
+| **Price** | Free for personal and educational use |
+
+## Who it's for
+
+- Business travellers and sales representatives
+- Field technicians reimbursed for mileage
+- Freelancers who rebill expenses to clients
+- Volunteers and association members submitting expense claims
 
 ## Download
 
-| Platform | How |
+| Platform | Get it |
 | :--- | :--- |
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoExpenses) |
-| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/expenses/releases/latest/download/DeskitoExpenses-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/expenses/releases/latest/download/DeskitoExpenses-windows-x64-portable.zip) — unzip anywhere and run `Deskito Expenses.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/expenses/releases) |
+| **Windows 10/11 (x64)** | [**Installer (.msi)**](https://github.com/deskitoapp/expenses/releases/latest/download/DeskitoExpenses-windows-x64.msi) — recommended. Installs for your user only, no administrator rights, Start menu entry. |
+| | [Portable ZIP](https://github.com/deskitoapp/expenses/releases/latest/download/DeskitoExpenses-windows-x64-portable.zip) — unzip anywhere and run `Deskito Expenses.exe`. |
+| **winget** | `winget install Deskito.Expenses` — available once the package is approved in the winget catalog. |
+| **Android** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoExpenses) |
 
-Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+All versions, release notes and `SHA256SUMS`: [Releases](https://github.com/deskitoapp/expenses/releases). **Updating:** run the new installer over the old one, or replace the portable folder; your data lives in your user profile and is kept. **First launch:** the Windows build is not code-signed yet, so Windows may show an "unknown publisher" warning; compare the file's SHA-256 with `SHA256SUMS` on the release page.
 
-## What it does
+<p align="center">
+<img src="assets/01-home.png" width="190" alt="Deskito Expenses on Android: home">
+<img src="assets/02-expense.png" width="190" alt="Deskito Expenses on Android: expense">
+<img src="assets/03-deliver.png" width="190" alt="Deskito Expenses on Android: deliver">
+<img src="assets/04-mileage.png" width="190" alt="Deskito Expenses on Android: mileage">
+</p>
 
-Deskito Expenses is the offline expense tracker that fills itself in while you work: snap a receipt, log your mileage, and at month-end deliver a clean PDF with every receipt plus an XLSX spreadsheet with the totals already calculated.
+<a id="features"></a>
 
-Built for business travelers, sales reps, field technicians, freelancers and volunteers. No account, no cloud, no subscription: everything stays on your phone inside an encrypted vault.
+## Features
 
 ### Every expense in seconds
 
-- Snap a receipt photo, or share a photo or PDF from any app into Deskito Expenses.
-- One-tap dates (Today, Yesterday, calendar), icon categories and payment method.
-- Electronic invoices (XML or P7M) from hotels and rentals: amount, VAT, supplier and invoice number arrive accurately without retyping.
-- Paper receipt and card slip for the same purchase? The app suggests merging them so nothing is counted twice.
-- Multiple line items from one document: room and dinner on the same hotel bill.
+- Photograph a receipt, or share a photo or PDF from any app.
+- One-tap dates, icon categories and payment method.
+- Electronic invoices (XML or P7M): amount, VAT, supplier and invoice number are read without retyping.
+- Receipt and card slip for the same purchase? The app suggests merging them so nothing is counted twice.
+- Several line items from one document, such as room and dinner on the same hotel bill.
 
-### Mileage log and trips
+### Mileage and trips
 
-- Mileage reimbursement at your custom rate per km with saved frequent routes: one-way or return in one tap.
-- Suggested trips that group expenses automatically by place and dates.
-- Foreign currencies with exchange rate, personal share, company-paid items, and expenses without a receipt with a written reason.
+- Mileage at your own rate per km, with saved routes, one-way or return in one tap.
+- Suggested trips that group expenses by place and date.
+- Foreign currencies with exchange rate, personal share, company-paid items, and expenses without receipt with a written reason.
 
 ### Delivery in one tap
 
-- Delivery PDF: cover page with totals, itemized expense list, missing-receipt declaration and every receipt on its own full page.
-- XLSX spreadsheet with real formulas: summary, category totals and a filterable data table.
-- Also export CSV, JSON and a ZIP archive containing all original files.
+- Delivery PDF: cover with totals, itemised list, missing-receipt declaration and every receipt on its own page.
+- XLSX workbook with real formulas: summary, category totals and a filterable table.
+- Also CSV, JSON and a ZIP archive with all original files.
 
-### Depth when you need IT, hidden when you don't
+### Only the fields you use
 
-Choose your profile (Just me, Freelancer, Employee) to show only the fields you actually use: cost centres, clients and rebillable expenses, VAT, and meal attendees. Everything else stays out of sight.
+- Choose a profile (Just me, Freelancer, Employee): cost centres, clients and rebilling, VAT and meal attendees appear only when needed.
 
-### True privacy
+## How your data moves
 
-- Zero Internet permission: your receipts never leave your device.
-- Encrypted database (SQLCipher AES-256) and encrypted document files with OS-protected keys.
-- No ads, no tracking, no data collected.
+```mermaid
+flowchart LR
+  you(["You"]) --> app["Deskito Expenses<br/>on your phone or PC"]
+  app --> files[("Files on your device<br/>PDF · exports · backups")]
+  app -.-x|"no network permission"| net(("Internet"))
+```
 
-### Frequently asked questions
+The Android app declares no permissions at all: no network, no camera permission (photos go through the system camera app, files through the system picker).
 
-**Does Deskito Expenses need an account or upload receipts to the cloud?**
-No. Deskito Expenses has zero Internet permission, requires no sign-in and stores every record and attachment locally in an AES-256 SQLCipher vault.
+## Technical details
 
-**What files can I hand in to accounting or my company?**
-In one tap you can generate a delivery PDF with cover totals and full-page receipts, an XLSX workbook with live formulas, plus CSV, JSON and a ZIP archive of original attachments.
+| Item | Specification |
+| :--- | :--- |
+| **Imports** | Photos, PDF, electronic invoices (XML, P7M) |
+| **Export** | PDF, XLSX with formulas, CSV, JSON, ZIP of originals |
+| **Storage** | SQLCipher AES-256 database, encrypted files |
+| **Profiles** | Just me, Freelancer, Employee |
 
-**Does it handle mileage, business trips and e-invoices?**
-Yes. You can log mileage with saved routes and custom rates, organize expenses into suggested trips, and import XML/P7M electronic invoices accurately.
+## On Windows
 
-Note: tax and reimbursement rules depend on your country and company policy. The app helps you collect and organize data; check with your accountant for doubtful cases.
+- Add receipts by dragging photos, PDFs or electronic invoices onto the app.
+- Records and attachments are encrypted on the PC with keys protected by Windows.
+- Data folder: `%APPDATA%\Deskito Expenses`. Back it up to keep your work; it is not removed when you update or uninstall.
 
-Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Privacy: https://deskito.app/en/privacy/expenses
+## Frequently asked questions
 
-**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+<details><summary><b>Does Deskito Expenses upload receipts?</b></summary>
 
-## Privacy
+No. The Android app has no network permission and no account; records and attachments stay in an encrypted vault on the device.
 
-- Works offline. No account, no ads, no tracking, no analytics.
-- Your files stay on your device, or travel only over your own local network when you send them.
-- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · Terms: [www.deskito.app/en/terms](https://www.deskito.app/en/terms)
+</details>
 
-## About
+<details><summary><b>What do I hand in to accounting?</b></summary>
 
-Deskito Expenses is part of [Deskito](https://www.deskito.app/en), a family of offline-first apps for Android and Windows. Source code is not public; this repository hosts the Windows releases, documentation and changelog.
+A delivery PDF (cover with totals, itemised list, every receipt on its own page) and an XLSX workbook with live formulas. CSV, JSON and a ZIP of the originals are also available.
 
-Questions: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com) · Website: [www.deskito.app/en/expenses](https://www.deskito.app/en/expenses)
+</details>
+
+<details><summary><b>Can it read electronic invoices?</b></summary>
+
+Yes. XML and P7M electronic invoices are imported with amount, VAT, supplier and invoice number, without retyping.
+
+</details>
+
+<details><summary><b>How does mileage work?</b></summary>
+
+Set your rate per km, save frequent routes and add a trip one-way or return with one tap.
+
+</details>
+
+<details><summary><b>Can I handle foreign currencies?</b></summary>
+
+Yes, with the exchange rate you enter, plus personal share and company-paid items.
+
+</details>
+
+All 10 answers: [docs/faq.md](docs/faq.md)
+
+## Good to know
+
+- Tax and reimbursement rules depend on your country and company policy. The app helps collect and organise data; check doubtful cases with your accountant.
+
+**This page in other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+
+## License and support
+
+- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
+- Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
+- Source code is not public. This repository hosts the Windows releases, documentation and changelog.
+
+## More Deskito apps
+
+| App | What it does |
+| :--- | :--- |
+| [Deskito Factory](https://github.com/deskitoapp/factory) | Read machine and PLC tags from your phone — no heavy vendor suites. |
+| [Deskito Flow](https://github.com/deskitoapp/flow) | Plan a real project with Gantt and deadlines without a steep course. |
+| [Deskito Notes](https://github.com/deskitoapp/notes) | Do the inspection and hand over the PDF report before leaving. |
+| [Deskito Print](https://github.com/deskitoapp/print) | Print labels, barcodes and packing forms right from the warehouse. |
+| [Deskito Diff](https://github.com/deskitoapp/diff) | Return to the exact spot and see what changed between two photos. |
+| [Deskito Space](https://github.com/deskitoapp/space) | Walk through a room and get a 2D floor plan and a 360° tour in one file. |
+| [Deskito Measure](https://github.com/deskitoapp/measure) | Count and measure parts in seconds from a single photo. |
+| [Deskito Send](https://github.com/deskitoapp/send) | Move files and notes between phone and PC — no cables, no cloud. |
+| [Deskito Pulse](https://github.com/deskitoapp/pulse) | Hear if a machine is unhealthy with your phone — before it breaks. |
+| [Deskito Meeting](https://github.com/deskitoapp/meeting) | Real-time meeting minutes, offline and without recording. Nothing leaves the device. |
+| [Deskito MQTT](https://github.com/deskitoapp/mqtt) | Local MQTT broker, live topic inspector, bridge and IoT dashboards offline. |
+| [Deskito Net](https://github.com/deskitoapp/net) | Your network explained on a live map: devices, open ports and checks offline. |
+
+<p align="center"><sub>Deskito Expenses is part of <a href="https://www.deskito.app/en">Deskito</a>: simple apps for field and office work that run on your device, with no account and no cloud.</sub></p>
