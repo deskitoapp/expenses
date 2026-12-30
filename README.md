@@ -16,6 +16,7 @@
 <p align="center">
 <a href="#download"><b>Download</b></a> ·
 <a href="#features">Features</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
 <a href="docs/faq.md">FAQ</a> ·
 <a href="docs/privacy-and-permissions.md">Privacy</a> ·
 <a href="https://www.deskito.app/en/expenses">Website</a>
@@ -34,7 +35,7 @@ Deskito Expenses collects receipts, mileage and trips while you work and, at mon
 | **Network** | None. Network permissions are removed from the Android app, and the build fails if one is added. |
 | **Your data** | On the device, in an AES-256 encrypted database (SQLCipher) with encrypted attachments. |
 | **Languages** | English and Italian |
-| **Price** | Free for personal and educational use |
+| **Price** | Free for personal, educational and non-commercial use |
 
 ## Who it's for
 
@@ -115,6 +116,14 @@ The Android app declares no permissions at all: no network, no camera permission
 - Records and attachments are encrypted on the PC with keys protected by Windows.
 - Data folder: `%APPDATA%\Deskito Expenses`. Back it up to keep your work; it is not removed when you update or uninstall.
 
+## Guides
+
+- [How to build a PDF and XLSX expense report from receipts offline with no cloud](docs/guides/en/build-pdf-xlsx-expense-report-from-receipts-offline.md)
+- [How to import XML and P7M electronic invoices into your expense report accurately](docs/guides/en/import-xml-p7m-electronic-invoices-into-expense-report.md)
+- [How to track mileage reimbursement and grouped business trips offline](docs/guides/en/track-mileage-reimbursement-grouped-business-trips-offline.md)
+
+More languages: [docs/guides](docs/guides/README.md)
+
 ## Frequently asked questions
 
 <details><summary><b>Does Deskito Expenses upload receipts?</b></summary>
@@ -147,7 +156,7 @@ Yes, with the exchange rate you enter, plus personal share and company-paid item
 
 </details>
 
-All 10 answers: [docs/faq.md](docs/faq.md)
+All 15 answers: [docs/faq.md](docs/faq.md)
 
 ## Good to know
 
@@ -157,7 +166,7 @@ All 10 answers: [docs/faq.md](docs/faq.md)
 
 ## License and support
 
-- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Free for personal, educational and non-commercial use. Business use requires a commercial license: see [LICENSE.md](LICENSE.md), the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
 - Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
 - Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
 - Source code is not public. This repository hosts the Windows releases, documentation and changelog.

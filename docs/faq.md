@@ -36,6 +36,26 @@ Yes. The Freelancer profile shows clients and rebillable expenses.
 
 Yes. The database uses SQLCipher (AES-256) and attachments are encrypted, with keys protected by the operating system.
 
+## Do photographed receipts go to any cloud server?
+
+No: Deskito Expenses has zero Internet permission and stores every record and file encrypted locally in SQLCipher AES-256.
+
+## Does the app track my location with background GPS?
+
+No. It never runs background GPS tracking; you simply log routes and distances yourself in your encrypted local vault.
+
+## How do I handle a hotel bill that includes personal extras?
+
+You can split multi-line documents or set a personal share so only the reimbursable portion is counted in the report.
+
+## Do I have to unwrap a .p7m envelope before importing?
+
+No: Deskito Expenses reads both plain .xml files and signed .p7m envelopes directly on your device.
+
+## Does this replace legal tax archiving or accounting advice?
+
+No: the app organizes receipts and prepares delivery packages, while statutory archiving follows local tax rules.
+
 ## Is it free?
 
 It is free for personal and educational use. For business use, see the licensing information on deskito.app.
